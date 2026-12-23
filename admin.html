@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Админка — SparkClient</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="account.css">
+</head>
+<body class="account-body">
+  <div class="fx" aria-hidden="true">
+    <div class="fx-art"></div>
+    <div class="fx-vignette"></div>
+    <div class="fx-grain"></div>
+  </div>
+
+  <header class="header is-scrolled">
+    <div class="container header__inner">
+      <a href="/" class="logo">
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 2l2.6 6.6L21 11l-6.4 2.4L12 20l-2.6-6.6L3 11l6.4-2.4L12 2z" fill="currentColor"/></svg>
+        <span>SparkClient</span>
+      </a>
+      <nav class="nav">
+        <a href="/">На главную</a>
+        <a href="/cabinet">Кабинет</a>
+      </nav>
+      <button class="btn btn--sm btn--ghost" id="adminLogoutBtn" type="button" hidden>Выйти</button>
+    </div>
+  </header>
+
+  <main class="account container">
+    <section id="adminLoginView" hidden>
+      <div class="panel auth-panel">
+        <form id="adminLoginForm" class="form" novalidate>
+          <h1>Вход в админку</h1>
+          <label>Пароль администратора
+            <input name="password" type="password" autocomplete="current-password" required>
+          </label>
+          <button class="btn btn--primary" type="submit">Войти</button>
+        </form>
+        <p class="form-msg" id="adminLoginMsg" role="alert"></p>
+      </div>
+    </section>
+
+    <section id="adminView" hidden>
+      <div class="cabinet-top">
+        <div>
+          <h1>Заказы</h1>
+          <p class="muted" id="adminSummary">Загрузка...</p>
+        </div>
+        <button class="btn btn--ghost btn--sm" id="refreshBtn" type="button">Обновить</button>
+      </div>
+      <p class="form-msg" id="adminMsg" role="alert"></p>
+      <div id="adminOrders" class="orders admin-orders"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <span>© 2026 SparkClient</span>
+      <a href="/">На главную</a>
+    </div>
+  </footer>
+
+  <script src="admin.js"></script>
+</body>
+</html>

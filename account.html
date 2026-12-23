@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Личный кабинет — SparkClient</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="account.css">
+</head>
+<body class="account-body">
+  <div class="fx" aria-hidden="true">
+    <div class="fx-art"></div>
+    <div class="fx-vignette"></div>
+    <div class="fx-grain"></div>
+  </div>
+
+  <header class="header is-scrolled">
+    <div class="container header__inner">
+      <a href="/" class="logo">
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 2l2.6 6.6L21 11l-6.4 2.4L12 20l-2.6-6.6L3 11l6.4-2.4L12 2z" fill="currentColor"/></svg>
+        <span>SparkClient</span>
+      </a>
+      <nav class="nav">
+        <a href="/#features">Возможности</a>
+        <a href="/#screens">Интерфейс</a>
+        <a href="/cabinet">Кабинет</a>
+      </nav>
+      <a class="btn btn--sm btn--primary" href="https://funpay.com/users/14177639/" target="_blank" rel="noopener">Купить клиент</a>
+    </div>
+  </header>
+
+  <main class="account container">
+    <section id="authView" hidden>
+      <div class="panel auth-panel">
+        <div class="auth-tabs">
+          <button class="auth-tab is-active" data-tab="login" type="button">Вход</button>
+          <button class="auth-tab" data-tab="register" type="button">Регистрация</button>
+        </div>
+
+        <form id="loginForm" class="form" novalidate>
+          <h1>Вход в кабинет</h1>
+          <label>Логин
+            <input name="username" autocomplete="username" placeholder="nickname" required>
+          </label>
+          <label>Пароль
+            <input name="password" type="password" autocomplete="current-password" placeholder="••••••••" required>
+          </label>
+          <button class="btn btn--primary" type="submit">Войти</button>
+        </form>
+
+        <form id="registerForm" class="form" hidden novalidate>
+          <h1>Регистрация</h1>
+          <label>Логин
+            <input name="username" autocomplete="username" placeholder="nickname" minlength="3" maxlength="24" required>
+          </label>
+          <label>Пароль
+            <input name="password" type="password" autocomplete="new-password" placeholder="минимум 6 символов" minlength="6" required>
+          </label>
+          <button class="btn btn--primary" type="submit">Создать аккаунт</button>
+        </form>
+
+        <p class="form-msg" id="authMsg" role="alert"></p>
+      </div>
+    </section>
+
+    <section id="cabinetView" hidden>
+      <div class="cabinet-top">
+        <div>
+          <h1>Личный кабинет</h1>
+          <p class="muted">Вы вошли как <b id="userName"></b></p>
+        </div>
+        <button class="btn btn--ghost btn--sm" id="logoutBtn" type="button">Выйти</button>
+      </div>
+
+      <div class="cabinet-grid">
+        <div class="panel">
+          <h2>Получить ключ</h2>
+          <ol class="steps">
+            <li>Оплати клиент на <a href="https://funpay.com/users/14177639/" target="_blank" rel="noopener">FunPay</a> и скопируй номер заказа.</li>
+            <li>Запусти лаунчер — окно «Активация SparkClient» покажет твой HWID.</li>
+            <li>Заполни форму ниже. Ключ появится здесь после проверки заказа.</li>
+          </ol>
+          <form id="orderForm" class="form" novalidate>
+            <label>Номер заказа FunPay
+              <input name="funpay_order" placeholder="например A1B2C3D4" maxlength="64" required>
+            </label>
+            <label>HWID из лаунчера
+              <input name="hwid" placeholder="XXXX-XXXX-XXXX" maxlength="14" required>
+            </label>
+            <label>Срок
+              <select name="term">
+                <option value="7d">7 дней</option>
+                <option value="30d" selected>30 дней</option>
+                <option value="forever">Навсегда</option>
+              </select>
+            </label>
+            <button class="btn btn--primary" type="submit" id="orderSubmit">Отправить заявку</button>
+          </form>
+          <p class="form-msg" id="orderMsg" role="alert"></p>
+        </div>
+
+        <div class="panel">
+          <h2>Мои заказы</h2>
+          <div id="ordersList" class="orders">
+            <p class="muted">Загрузка...</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <span>© 2026 SparkClient</span>
+      <a href="/">На главную</a>
+    </div>
+  </footer>
+
+  <script src="account.js"></script>
+</body>
+</html>

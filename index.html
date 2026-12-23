@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SparkClient — приватный клиент для Minecraft 26.3</title>
+  <meta name="description" content="SparkClient — приватный клиент для Minecraft 26.3 на Fabric: 79 модулей, косметика, HUD и собственный лаунчер с автообновлением.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="fx" aria-hidden="true">
+    <div class="fx-art"></div>
+    <div class="fx-vignette"></div>
+    <div class="fx-grain"></div>
+  </div>
+
+  <header class="header">
+    <div class="container header__inner">
+      <a href="#" class="logo">
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 2l2.6 6.6L21 11l-6.4 2.4L12 20l-2.6-6.6L3 11l6.4-2.4L12 2z" fill="currentColor"/></svg>
+        <span>SparkClient</span>
+      </a>
+      <nav class="nav">
+        <a href="#features">Возможности</a>
+        <a href="#screens">Интерфейс</a>
+        <a href="#faq">Вопросы</a>
+        <a href="/cabinet">Кабинет</a>
+      </nav>
+      <a class="btn btn--sm btn--primary" href="https://funpay.com/users/14177639/" target="_blank" rel="noopener">Купить клиент</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero__inner">
+        <h1 class="hero__title reveal">SparkClient</h1>
+        <p class="hero__text reveal">
+          Приватный клиент для Minecraft 26.3 с собственным лаунчером,<br class="hide-sm">
+          79 модулями, косметикой и автообновлением.
+        </p>
+        <div class="hero__actions reveal">
+          <a class="btn btn--primary" href="https://funpay.com/users/14177639/" target="_blank" rel="noopener">
+            Купить клиент
+            <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <a class="btn btn--ghost" href="#screens">Посмотреть интерфейс</a>
+        </div>
+        <div class="hero__meta reveal">
+          <span>Windows 10/11</span>
+          <span>Без лицензии</span>
+          <span>Java 21 / 25</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="stats container reveal">
+      <div class="stat"><b>79</b><span>модулей</span></div>
+      <div class="stat"><b>6</b><span>категорий</span></div>
+      <div class="stat"><b>26.3</b><span>Minecraft</span></div>
+      <div class="stat"><b>Auto</b><span>обновления</span></div>
+    </section>
+
+    <section class="section container" id="features">
+      <div class="section__head reveal">
+        <span class="eyebrow">Возможности</span>
+        <h2>Коротко о главном</h2>
+      </div>
+      <div class="grid grid--3">
+        <article class="card reveal">
+          <div class="card__icon">
+            <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          </div>
+          <h3>ClickGUI</h3>
+          <p>Поиск по модулям, тумблеры, бинды и размытие фона.</p>
+        </article>
+        <article class="card reveal">
+          <div class="card__icon">
+            <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M13 3L4 14h6l-1 7 9-11h-6l1-7z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+          </div>
+          <h3>Бой и движение</h3>
+          <p>AttackAura, TriggerBot, AutoTotem, Elytra, Speed, Sprint и другое.</p>
+        </article>
+        <article class="card reveal">
+          <div class="card__icon">
+            <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M2 12s4-6 10-6 10 6 10 6-4 6-10 6S2 12 2 12z" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="2.5" fill="currentColor"/></svg>
+          </div>
+          <h3>Визуал</h3>
+          <p>ESP, Nametags, Tracers, Chams, кастомное небо, время и туман.</p>
+        </article>
+        <article class="card reveal">
+          <div class="card__icon">
+            <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><rect x="3" y="4" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M8 21h8M12 18v3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+          </div>
+          <h3>HUD</h3>
+          <p>Редактор HUD: Watermark, ArrayList, TargetHUD, Keystrokes, Keybinds.</p>
+        </article>
+        <article class="card reveal">
+          <div class="card__icon">
+            <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M12 3l2.2 4.8L19 9l-3.5 3.6.8 5.4L12 15.6 7.7 18l.8-5.4L5 9l4.8-1.2L12 3z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+          </div>
+          <h3>Косметика</h3>
+          <p>Крылья, шляпы, плащи, ауры, питомцы и скины на оружие.</p>
+        </article>
+        <article class="card reveal">
+          <div class="card__icon">
+            <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M9 18V6l10-2v12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><circle cx="6.5" cy="18" r="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="16.5" cy="16" r="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
+          </div>
+          <h3>Музыка и статус</h3>
+          <p>Оверлей с треком и обложкой, Discord Rich Presence.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section container" id="screens">
+      <div class="section__head reveal">
+        <span class="eyebrow">Интерфейс</span>
+        <h2>Как это выглядит</h2>
+      </div>
+      <div class="shots">
+        <figure class="shot shot--wide reveal">
+          <div class="shot__frame">
+            <img src="launcher.png" alt="Лаунчер SparkClient" loading="lazy">
+          </div>
+          <figcaption><span>Лаунчер</span><span class="shot__hint">Нажмите, чтобы увеличить</span></figcaption>
+        </figure>
+        <div class="shots__row">
+          <figure class="shot reveal">
+            <div class="shot__frame">
+              <img src="clickgui.png" alt="ClickGUI SparkClient" loading="lazy">
+            </div>
+            <figcaption><span>ClickGUI</span><span class="shot__hint">Нажмите, чтобы увеличить</span></figcaption>
+          </figure>
+          <figure class="shot reveal">
+            <div class="shot__frame">
+              <img src="hud.png" alt="HUD и косметика SparkClient" loading="lazy">
+            </div>
+            <figcaption><span>HUD в игре</span><span class="shot__hint">Нажмите, чтобы увеличить</span></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="buy">
+      <div class="buy reveal">
+        <div class="buy__text">
+          <span class="eyebrow">Покупка</span>
+          <h2>Купить SparkClient</h2>
+          <p>Выберите срок на FunPay — 7 дней, 30 дней или навсегда. Установщик и ключ выдаются в чате заказа.</p>
+        </div>
+        <div class="buy__side">
+          <ul class="buy__list">
+            <li>Установщик для Windows</li>
+            <li>Автообновления клиента</li>
+            <li>Ключ в личном кабинете</li>
+          </ul>
+          <a class="btn btn--primary btn--lg" href="https://funpay.com/users/14177639/" target="_blank" rel="noopener">
+            Купить клиент
+            <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <a class="buy__cabinet-link" href="/cabinet">Уже оплатил? Получить ключ в кабинете →</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="faq">
+      <div class="section__head reveal">
+        <span class="eyebrow">FAQ</span>
+        <h2>Частые вопросы</h2>
+      </div>
+      <div class="faq">
+        <details class="reveal">
+          <summary>Нужна ли лицензия Minecraft?</summary>
+          <p>Нет. Вход выполняется по никнейму, лаунчер сам скачивает игру, Fabric и файлы клиента.</p>
+        </details>
+        <details class="reveal">
+          <summary>Как происходит активация?</summary>
+          <p>Зарегистрируйся в кабинете, укажи номер заказа FunPay и HWID из окна активации. После проверки ключ появится в кабинете — его нужно вставить в лаунчер.</p>
+        </details>
+        <details class="reveal">
+          <summary>Как устанавливается клиент?</summary>
+          <p>Запустите установщик, нажмите Install и откройте появившийся ярлык. Первый запуск скачает около 700 МБ.</p>
+        </details>
+        <details class="reveal">
+          <summary>Обновления платные?</summary>
+          <p>Нет. Лаунчер сам проверяет и скачивает новую версию клиента при запуске.</p>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <span>© 2026 SparkClient</span>
+      <span class="footer__note">Не связан с Mojang Studios и Microsoft.</span>
+      <a href="https://funpay.com/users/14177639/" target="_blank" rel="noopener">FunPay</a>
+    </div>
+  </footer>
+
+  <div class="lightbox" id="lightbox" hidden>
+    <button class="lightbox__close" aria-label="Закрыть">&times;</button>
+    <img src="" alt="">
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
